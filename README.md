@@ -15,7 +15,6 @@
 I build quiet, local-first tools in the open. No feeds, no algorithms,
 no tracking — software that respects your attention and your data.
 
-[![murakebe-lite](https://img.shields.io/badge/⭐_murakebe--lite-2563eb?style=for-the-badge)](https://github.com/LibreVim/murakebe-lite)
 
 </div>
 
